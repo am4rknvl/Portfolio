@@ -18,9 +18,7 @@ import {
   Zap,
   Users,
   Shield,
-  Smartphone,
-  MessageSquare,
-  TrendingUp,
+
   Layers,
   GitBranch,
   Terminal,
@@ -32,7 +30,6 @@ function App() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [showScrollTop, setShowScrollTop] = useState(false);
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-  const [activeProject, setActiveProject] = useState(0);
   const heroRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
@@ -63,15 +60,64 @@ function App() {
   };
 
   const techStack = [
-    { name: 'Golang', icon: Code2, color: 'from-blue-400 to-blue-600', description: 'High-performance backend systems' },
-    { name: 'Python', icon: Terminal, color: 'from-yellow-400 to-orange-500', description: 'FastAPI & AI integration' },
-    { name: 'React.js', icon: Cpu, color: 'from-cyan-400 to-blue-500', description: 'Modern frontend experiences' },
-    { name: 'Next.js', icon: Globe, color: 'from-gray-700 to-gray-900', description: 'Full-stack web applications' },
-    { name: 'PostgreSQL', icon: Database, color: 'from-blue-500 to-indigo-600', description: 'Scalable data architecture' },
-    { name: 'OpenAI', icon: Brain, color: 'from-purple-500 to-pink-600', description: 'AI-native applications' },
-    { name: 'Microservices', icon: Layers, color: 'from-green-400 to-emerald-600', description: 'Distributed systems' },
-    { name: 'Cloud', icon: Cloud, color: 'from-sky-400 to-blue-600', description: 'Scalable infrastructure' }
+    { 
+      name: 'Golang', 
+      icon: Code2, 
+      color: 'from-blue-400 to-blue-600', 
+      description: 'High-performance backend systems',
+      link: 'https://go.dev/doc/'
+    },
+    { 
+      name: 'Python', 
+      icon: Terminal, 
+      color: 'from-yellow-400 to-orange-500', 
+      description: 'FastAPI & AI integration',
+      link: 'https://docs.python.org/3/'
+    },
+    { 
+      name: 'React.js', 
+      icon: Cpu, 
+      color: 'from-cyan-400 to-blue-500', 
+      description: 'Modern frontend experiences',
+      link: 'https://react.dev/learn'
+    },
+    { 
+      name: 'Next.js', 
+      icon: Globe, 
+      color: 'from-gray-700 to-gray-900', 
+      description: 'Full-stack web applications',
+      link: 'https://nextjs.org/docs'
+    },
+    { 
+      name: 'PostgreSQL', 
+      icon: Database, 
+      color: 'from-blue-500 to-indigo-600', 
+      description: 'Scalable data architecture',
+      link: 'https://www.postgresql.org/docs/'
+    },
+    { 
+      name: 'OpenAI', 
+      icon: Brain, 
+      color: 'from-purple-500 to-pink-600', 
+      description: 'AI-native applications',
+      link: 'https://platform.openai.com/docs'
+    },
+    { 
+      name: 'Microservices', 
+      icon: Layers, 
+      color: 'from-green-400 to-emerald-600', 
+      description: 'Distributed systems',
+      link: 'https://microservices.io/patterns/index.html'
+    },
+    { 
+      name: 'Cloud', 
+      icon: Cloud, 
+      color: 'from-sky-400 to-blue-600', 
+      description: 'Scalable infrastructure',
+      link: 'https://learn.microsoft.com/en-us/azure/architecture/guide/technology-choices/cloud-computing'
+    }
   ];
+  
 
   const projects = [
     {
